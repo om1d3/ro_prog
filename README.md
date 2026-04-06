@@ -18,6 +18,15 @@ While the Romanian (Programmers) layout is a well-established community conventi
 
 ---
 
+## Repository Contents
+
+| File | Description |
+|---|---|
+| `README.md` | This guide |
+| `restore-ro-prog.sh` | Script to restore all XKB files after a package update |
+
+---
+
 ## Prerequisites
 
 You'll be editing files owned by `xkeyboard-config`, so you'll need `sudo` access. The guide also includes a step to protect your changes from being wiped by package updates.
